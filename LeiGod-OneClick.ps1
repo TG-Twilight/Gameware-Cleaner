@@ -4699,7 +4699,7 @@ function Main {
         $restoreCmd = @'
 @echo off
 chcp 65001 >nul
-powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0LeiGod-OneClick.ps1" -Restore -BackupDir "%~dp0"
+powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0LeiGod-OneClick.ps1" -Restore -BackupDir "%~dp0."
 '@
         Set-Content -LiteralPath (Join-Path $backupPath 'restore.cmd') -Value $restoreCmd -Encoding ASCII
         $readme = @'
